@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Define the Alien bean -->
+    <bean id="alien" class="com.example.SpringDemo.Alien" scope="prototype" autowire="byType">
+   <!-- <sontructor-arg value="12"></sontructor-arg> -->
+    <property name="age" value="10"></property>
+    <!--<property name="com" ref="desktop"></property>-instead of using this line use autowire -->
+    </bean>
+    <bean id="laptop" class="com.example.SpringDemo.Laptop" primary="true"></bean>
+    <bean id="desktop" class="com.example.SpringDemo.Desktop"></bean>
+
+</beans>
